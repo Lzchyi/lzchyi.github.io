@@ -1,22 +1,22 @@
 {
-  "checked_at": "2026-11-29T07:19:14Z",
+  "checked_at": "2026-11-29T20:27:41Z",
   "constructor_standings": [
     {
       "driver_id": null,
       "id": "mercedes",
-      "points": 666.0,
+      "points": 709.0,
       "position": 1,
       "primary_label": "Mercedes",
       "secondary_label": null,
       "short_name": null,
       "team_id": "mercedes",
       "team_label": "Mercedes",
-      "wins": 12
+      "wins": 13
     },
     {
       "driver_id": null,
       "id": "ferrari",
-      "points": 517.0,
+      "points": 531.0,
       "position": 2,
       "primary_label": "Ferrari",
       "secondary_label": null,
@@ -28,7 +28,7 @@
     {
       "driver_id": null,
       "id": "red_bull",
-      "points": 440.0,
+      "points": 456.0,
       "position": 3,
       "primary_label": "Red Bull",
       "secondary_label": null,
@@ -40,7 +40,7 @@
     {
       "driver_id": null,
       "id": "mclaren",
-      "points": 431.0,
+      "points": 456.0,
       "position": 4,
       "primary_label": "McLaren",
       "secondary_label": null,
@@ -52,7 +52,7 @@
     {
       "driver_id": null,
       "id": "rb",
-      "points": 114.0,
+      "points": 116.0,
       "position": 5,
       "primary_label": "RB F1 Team",
       "secondary_label": null,
@@ -88,7 +88,7 @@
     {
       "driver_id": null,
       "id": "audi",
-      "points": 28.0,
+      "points": 29.0,
       "position": 8,
       "primary_label": "Audi",
       "secondary_label": null,
@@ -138,19 +138,19 @@
     {
       "driver_id": "antonelli",
       "id": "antonelli",
-      "points": 402.0,
+      "points": 427.0,
       "position": 1,
       "primary_label": "Andrea Kimi Antonelli",
       "secondary_label": "Mercedes",
       "short_name": null,
       "team_id": "mercedes",
       "team_label": "Mercedes",
-      "wins": 9
+      "wins": 10
     },
     {
       "driver_id": "max_verstappen",
       "id": "max_verstappen",
-      "points": 304.0,
+      "points": 316.0,
       "position": 2,
       "primary_label": "Max Verstappen",
       "secondary_label": "Red Bull",
@@ -160,22 +160,10 @@
       "wins": 4
     },
     {
-      "driver_id": "hamilton",
-      "id": "hamilton",
-      "points": 267.0,
-      "position": 3,
-      "primary_label": "Lewis Hamilton",
-      "secondary_label": "Ferrari",
-      "short_name": null,
-      "team_id": "ferrari",
-      "team_label": "Ferrari",
-      "wins": 1
-    },
-    {
       "driver_id": "russell",
       "id": "russell",
-      "points": 264.0,
-      "position": 4,
+      "points": 282.0,
+      "position": 3,
       "primary_label": "George Russell",
       "secondary_label": "Mercedes",
       "short_name": null,
@@ -184,9 +172,21 @@
       "wins": 3
     },
     {
+      "driver_id": "hamilton",
+      "id": "hamilton",
+      "points": 275.0,
+      "position": 4,
+      "primary_label": "Lewis Hamilton",
+      "secondary_label": "Ferrari",
+      "short_name": null,
+      "team_id": "ferrari",
+      "team_label": "Ferrari",
+      "wins": 1
+    },
+    {
       "driver_id": "norris",
       "id": "norris",
-      "points": 264.0,
+      "points": 274.0,
       "position": 5,
       "primary_label": "Lando Norris",
       "secondary_label": "McLaren",
@@ -198,7 +198,7 @@
     {
       "driver_id": "leclerc",
       "id": "leclerc",
-      "points": 250.0,
+      "points": 256.0,
       "position": 6,
       "primary_label": "Charles Leclerc",
       "secondary_label": "Ferrari",
@@ -210,7 +210,7 @@
     {
       "driver_id": "piastri",
       "id": "piastri",
-      "points": 167.0,
+      "points": 182.0,
       "position": 7,
       "primary_label": "Oscar Piastri",
       "secondary_label": "McLaren",
@@ -222,7 +222,7 @@
     {
       "driver_id": "hadjar",
       "id": "hadjar",
-      "points": 122.0,
+      "points": 126.0,
       "position": 8,
       "primary_label": "Isack Hadjar",
       "secondary_label": "Red Bull",
@@ -234,7 +234,7 @@
     {
       "driver_id": "lawson",
       "id": "lawson",
-      "points": 89.0,
+      "points": 91.0,
       "position": 9,
       "primary_label": "Liam Lawson",
       "secondary_label": "RB F1 Team",
@@ -294,7 +294,7 @@
     {
       "driver_id": "bortoleto",
       "id": "bortoleto",
-      "points": 14.0,
+      "points": 15.0,
       "position": 14,
       "primary_label": "Gabriel Bortoleto",
       "secondary_label": "Audi",
@@ -440,5 +440,5 @@
   "round": 22,
   "season": 2026,
   "source": "jolpica",
-  "updated_at": "2026-11-29T07:19:14Z"
+  "updated_at": "2026-11-29T20:27:41Z"
 }

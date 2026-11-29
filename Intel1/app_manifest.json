@@ -95,30 +95,30 @@
     {
       "content_type": "application/json",
       "name": "current_standings.json",
-      "sha256": "a25f6854cf81cc103ca9dbee56cd14069f336296ed94860047e10741488e5b66",
-      "updated_at": "2026-11-29T07:19:14Z",
+      "sha256": "8448b8895fa5165f6a78c1605fdf66b3a49a75576363a87621c2cd8ed61bdda4",
+      "updated_at": "2026-11-29T20:27:41Z",
       "url": "https://www.zhenchyi.com/Intel1/current_standings.json"
     },
     {
       "content_type": "application/json",
       "name": "news_brief.json",
-      "sha256": "95312ce38d1defd7e30ace6b5f6067d5cd5e1731b19336aed3ad0b204e755735",
-      "updated_at": "2026-11-27T08:20:39Z",
+      "sha256": "5cf34e68b69019466940ca609d3c41bb25da42ae55360de5f88cc992187b50c0",
+      "updated_at": "2026-11-29T20:27:41Z",
       "url": "https://www.zhenchyi.com/Intel1/news_brief.json"
     },
     {
       "content_type": "application/json",
       "name": "news_archive.json",
-      "sha256": "9395337996cb4d9f8a73e601937a554a40e788bf3092ba8dac4eb2a693aee46d",
+      "sha256": "7a7b98742574da4211f540241f616aafe66feb2f9584331b6217355b57a01dcc",
       "updated_at": "2026-10-21T16:35:21Z",
       "url": "https://www.zhenchyi.com/Intel1/news_archive.json"
     }
   ],
   "freshness_timestamp": "2026-10-19T06:12:48Z",
   "last_successful_full_run_at": "2026-10-19T06:12:48Z",
-  "publication_id": "9be435bba904375b90dcafe6030ac7e5a7d20d770d26f06b91d50a68e0c1edcf",
+  "publication_id": "c9c0b70a9380416a92a75207ffb1f4d6678d48e71187c311409fb5f7c99e8f5d",
   "run_id": "67b199fe-6d63-47f1-93d3-94a7384f6833",
   "schema_version": "1.1",
-  "updated_at": "2026-11-29T07:19:14Z",
+  "updated_at": "2026-11-29T20:28:03Z",
   "weekend_id": "2026-r18-united-states-grand-prix"
 }
