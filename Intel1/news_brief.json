@@ -1,6 +1,6 @@
 {
-  "brief_id": "news-1ed5f68ebd2ccc72372d",
-  "checked_at": "2026-11-29T20:27:41Z",
+  "brief_id": "news-51f860188b0de0d5d0c6",
+  "checked_at": "2026-12-02T02:12:30Z",
   "coverage_note": "Some sources could not be checked. These reports reflect the linked evidence that was available.",
   "coverage_status": "partial",
   "failed_sources": [
@@ -45,401 +45,407 @@
       "source_name": "Reuters Formula 1"
     }
   ],
-  "headline": "F2: Alexander Dunne takes victory and championship lead in Qatar Feature Race",
+  "headline": "On This Day: Champion Rosberg shocks Formula 1 by announcing retirement \u2013 RaceFans",
   "is_preview": false,
   "items": [
     {
-      "attribution": "Official source statement",
+      "attribution": "Reported claim",
       "claim_type": "fact",
-      "confidence_label": "official",
+      "confidence_label": "reported",
       "drivers": [
-        "Alexander Dunne",
-        "Gabriele Min\u00ec",
-        "Nikola Tsolov",
-        "Noel Le\u00f3n",
-        "Oliver Goethe",
-        "Ritomo Miyata",
-        "Laurens van Hoepen",
-        "Kush Maini",
-        "Joshua Duerksen",
-        "Sebasti\u00e1n Montoya"
+        "Nico Rosberg"
       ],
-      "headline": "F2: Alexander Dunne takes victory and championship lead in Qatar Feature Race",
-      "id": "story-6c01e22cf488b1cc5777",
-      "published_at": "2026-11-29T20:22:51Z",
+      "headline": "On This Day: Champion Rosberg shocks Formula 1 by announcing retirement \u2013 RaceFans",
+      "id": "story-fa558f45a493974abc8f",
+      "published_at": "2026-12-02T00:01:00Z",
       "sources": [
         {
-          "evidence_excerpt": "F2 Road to F1 Qatar Show more tags F2: Dunne takes victory and championship lead in Qatar Feature Race Alexander Dunne now leads the F2 championship standings after taking victory in the",
+          "evidence_excerpt": "Nico Rosberg stunned the Formula 1 world by announcing his retirement on this day 10 years ago. The Mercedes driver made the announcement five days after he won the world championship.",
           "evidence_excerpts": [
-            "F2 Road to F1 Qatar Show more tags F2: Dunne takes victory and championship lead in Qatar Feature Race Alexander Dunne now leads the F2 championship standings after taking victory in the",
-            "Qatar Feature Race. Nov 29, 2026 8:22pm UTC Alexander Dunne claimed victory in a tense Feature Race in Qatar and takes the F2 championship lead going into the final round in Abu",
-            "The Alpine Academy member now has 219 points and is six points clear of Nikola Tsolov \u2013 who finished sixth \u2013 going into the finale in Abu Dhabi."
+            "Nico Rosberg stunned the Formula 1 world by announcing his retirement on this day 10 years ago. The Mercedes driver made the announcement five days after he won the world championship.",
+            "Rosberg had signed a two-year contract extension to continue driving for Mercedes the previous July ."
           ],
-          "published_at": "2026-11-29T20:22:51Z",
-          "source_id": "formula1_official_latest",
-          "source_name": "Formula 1 Official Latest",
-          "url": "https://www.formula1.com/en/latest/article/f2-dunne-takes-victory-and-championship-lead-in-qatar-feature-race.3QlPnis5JlXmKy5JLxCEmn"
+          "published_at": "2026-12-02T00:01:00Z",
+          "source_id": "racefans_f1",
+          "source_name": "RaceFans Formula 1",
+          "url": "https://www.racefans.net/2026/12/02/on-this-day-nico-rosberg-announces-retirement/"
         }
       ],
-      "summary": "Formula 1 Official Latest: \u201cF2 Road to F1 Qatar Show more tags F2: Dunne takes victory and championship lead in Qatar Feature Race Alexander Dunne now leads the F2 championship standings after taking victory in the\u201d\n\n\u201cQatar Feature Race. Nov 29, 2026 8:22pm UTC Alexander Dunne claimed victory in a tense Feature Race in Qatar and takes the F2 championship lead going into the final round in Abu\u201d\n\n\u201cThe Alpine Academy member now has 219 points and is six points clear of Nikola Tsolov \u2013 who finished sixth \u2013 going into the finale in Abu Dhabi.\u201d",
+      "summary": "RaceFans Formula 1: \u201cNico Rosberg stunned the Formula 1 world by announcing his retirement on this day 10 years ago. The Mercedes driver made the announcement five days after he won the world championship.\u201d\n\n\u201cRosberg had signed a two-year contract extension to continue driving for Mercedes the previous July .\u201d",
       "teams": [
-        "Rodin Motorsport",
-        "MP Motorsport",
-        "Campos Racing",
-        "Hitech",
-        "TRIDENT",
-        "ART Grand Prix",
-        "Invicta Racing",
-        "DAMS Lucas Oil"
+        "Mercedes"
       ],
-      "topic": "race",
-      "updated_at": "2026-11-29T20:27:41Z",
-      "why_it_matters": "This report adds context for the next race or a completed session. The race forecast is published separately at its scheduled checkpoint."
+      "topic": "driver_market",
+      "updated_at": "2026-12-02T02:12:30Z",
+      "why_it_matters": "Driver and personnel developments can affect future team plans. Reported negotiations remain uncertain until announced."
+    },
+    {
+      "attribution": "Reported claim",
+      "claim_type": "fact",
+      "confidence_label": "reported",
+      "drivers": [
+        "George Russell",
+        "Fred Vesti"
+      ],
+      "headline": "Max Verstappen makes Red Bull demand as Mercedes confirm temporary F1 driver switch - RacingNews365 Review | RacingNews365",
+      "id": "story-2d78cd9c72107b58f36b",
+      "published_at": "2026-12-01T21:00:00Z",
+      "sources": [
+        {
+          "evidence_excerpt": "Russell will hand over the keys to his Mercedes for FP1 at the F1 season-ending Abu Dhabi Grand Prix to the team's reserve driver, Fred Vesti.",
+          "evidence_excerpts": [
+            "Russell will hand over the keys to his Mercedes for FP1 at the F1 season-ending Abu Dhabi Grand Prix to the team's reserve driver, Fred Vesti."
+          ],
+          "published_at": "2026-12-01T21:00:00Z",
+          "source_id": "racingnews365_f1",
+          "source_name": "RacingNews365 Formula 1",
+          "url": "https://racingnews365.com/max-verstappen-makes-red-bull-demand-as-mercedes-confirm-temporary-f1-driver-switch-racingnews365-review"
+        }
+      ],
+      "summary": "RacingNews365 Formula 1: \u201cRussell will hand over the keys to his Mercedes for FP1 at the F1 season-ending Abu Dhabi Grand Prix to the team's reserve driver, Fred Vesti.\u201d",
+      "teams": [
+        "Mercedes"
+      ],
+      "topic": "driver_market",
+      "updated_at": "2026-12-02T02:12:30Z",
+      "why_it_matters": "Driver and personnel developments can affect future team plans. Reported negotiations remain uncertain until announced."
     },
     {
       "attribution": "Unconfirmed claim",
-      "claim_type": "fact",
+      "claim_type": "analysis",
       "confidence_label": "unconfirmed",
       "drivers": [
-        "Lance Stroll"
+        "Oscar Piastri"
       ],
-      "headline": "Lance Stroll in doubt for Abu Dhabi GP as FIA confirms Aston Martin punishment",
-      "id": "story-c232c84aa23e1543a73a",
-      "published_at": "2026-11-29T20:11:01Z",
+      "headline": "McLaren denies Oscar Piastri 'breakthrough' despite back-to-back podiums",
+      "id": "story-d47fefb9916d8e267ac5",
+      "published_at": "2026-12-01T20:14:56Z",
       "sources": [
         {
-          "evidence_excerpt": "Aston Martin driver Lance Stroll Lance Stroll is in doubt for the Abu Dhabi GP after struggling with back pain, while Aston Martin has been hit with a \u20ac30,000 fine, \u20ac20,000 of",
+          "evidence_excerpt": "Has Piastri made a breakthrough, at last? McLaren boss Andrea Stella does not believe that recent successes mark a \u2018breakthrough\u2019 for Oscar Piastri , although he has taken encouragement from back-to-back podiums.",
           "evidence_excerpts": [
-            "Aston Martin driver Lance Stroll Lance Stroll is in doubt for the Abu Dhabi GP after struggling with back pain, while Aston Martin has been hit with a \u20ac30,000 fine, \u20ac20,000 of",
-            "The FIA stewards investigated the incident after the race, and punished the squad with a hefty \u20ac30,000 fine, \u20ac20,000 of that suspended for 12 months subject to no comparable incident occurring during",
-            "\u201cThis incident could have resulted in an injury to a pit crew member and therefore a significant penalty is warranted.\u201d Stroll ultimately recorded a 15th DNF of the season in Qatar."
+            "Has Piastri made a breakthrough, at last? McLaren boss Andrea Stella does not believe that recent successes mark a \u2018breakthrough\u2019 for Oscar Piastri , although he has taken encouragement from back-to-back podiums.",
+            "were considerably muted. \u201cI think I would not talk of a breakthrough,\u201d said Stella.",
+            "The upgrades might have helped. The track layout might have helped because Qatar certainly is one of the best circuits for Oscar.\u201d"
           ],
-          "published_at": "2026-11-29T20:11:01Z",
+          "published_at": "2026-12-01T20:14:56Z",
           "source_id": "planetf1",
           "source_name": "PlanetF1",
-          "url": "https://www.planetf1.com/news/fia-aston-martin-fine-lance-stroll-f1-2026-abu-dhabi-grand-prix"
+          "url": "https://www.planetf1.com/news/oscar-piastri-mclaren-andrea-stella-breakthrough"
         }
       ],
-      "summary": "PlanetF1: \u201cAston Martin driver Lance Stroll Lance Stroll is in doubt for the Abu Dhabi GP after struggling with back pain, while Aston Martin has been hit with a \u20ac30,000 fine, \u20ac20,000 of\u201d\n\n\u201cThe FIA stewards investigated the incident after the race, and punished the squad with a hefty \u20ac30,000 fine, \u20ac20,000 of that suspended for 12 months subject to no comparable incident occurring during\u201d\n\n\u201c\u201cThis incident could have resulted in an injury to a pit crew member and therefore a significant penalty is warranted.\u201d Stroll ultimately recorded a 15th DNF of the season in Qatar.\u201d",
+      "summary": "PlanetF1: \u201cHas Piastri made a breakthrough, at last? McLaren boss Andrea Stella does not believe that recent successes mark a \u2018breakthrough\u2019 for Oscar Piastri , although he has taken encouragement from back-to-back podiums.\u201d\n\n\u201cwere considerably muted. \u201cI think I would not talk of a breakthrough,\u201d said Stella.\u201d\n\n\u201cThe upgrades might have helped. The track layout might have helped because Qatar certainly is one of the best circuits for Oscar.\u201d\u201d",
       "teams": [
-        "Aston Martin"
+        "McLaren"
       ],
-      "topic": "penalty",
-      "updated_at": "2026-11-29T20:27:41Z",
-      "why_it_matters": "Official decisions can affect eligibility, classification or the starting grid. Check the cited decision and subsequent amendments."
+      "topic": "technical",
+      "updated_at": "2026-12-02T02:12:30Z",
+      "why_it_matters": "Technical changes can affect car performance and development priorities. Competitive gains require evidence from track running."
+    },
+    {
+      "attribution": "Reported claim",
+      "claim_type": "fact",
+      "confidence_label": "reported",
+      "drivers": [
+        "Valtteri Bottas",
+        "Sergio Perez",
+        "Colton Herta"
+      ],
+      "headline": "Cadillac reveal Valtteri Bottas investigation after 'right decision' to continue together | RacingNews365",
+      "id": "story-ef6ca892ae6a056d392b",
+      "published_at": "2026-12-01T19:00:00Z",
+      "sources": [
+        {
+          "evidence_excerpt": "Article To news overview \u00a9 XPB Images Cadillac F1 CEO Dan Towriss has admitted the team wanted to \"take a look\" at Valtteri Bottas' race pace before confirming he would continue with",
+          "evidence_excerpts": [
+            "Article To news overview \u00a9 XPB Images Cadillac F1 CEO Dan Towriss has admitted the team wanted to \"take a look\" at Valtteri Bottas' race pace before confirming he would continue with",
+            "investigated. \"Really, we did want to take a look at it,\" Towriss told media, including RacingNews365 . \"I think as we look across the races, his race pace...",
+            "\"But ultimately, when we took a look at it, Valtteri is the right guy. We want to keep Checo and Valtteri together. Their experience, the continuity, what they bring to the team."
+          ],
+          "published_at": "2026-12-01T19:00:00Z",
+          "source_id": "racingnews365_f1",
+          "source_name": "RacingNews365 Formula 1",
+          "url": "https://racingnews365.com/cadillac-reveal-valtteri-bottas-investigation-after-right-decision-to-continue-together"
+        }
+      ],
+      "summary": "RacingNews365 Formula 1: \u201cArticle To news overview \u00a9 XPB Images Cadillac F1 CEO Dan Towriss has admitted the team wanted to \"take a look\" at Valtteri Bottas' race pace before confirming he would continue with\u201d\n\n\u201cinvestigated. \"Really, we did want to take a look at it,\" Towriss told media, including RacingNews365 . \"I think as we look across the races, his race pace...\u201d\n\n\u201c\"But ultimately, when we took a look at it, Valtteri is the right guy. We want to keep Checo and Valtteri together. Their experience, the continuity, what they bring to the team.\u201d",
+      "teams": [
+        "Cadillac F1 Team"
+      ],
+      "topic": "driver_market",
+      "updated_at": "2026-12-02T02:12:30Z",
+      "why_it_matters": "Driver and personnel developments can affect future team plans. Reported negotiations remain uncertain until announced."
     },
     {
       "attribution": "Reported claim",
       "claim_type": "analysis",
       "confidence_label": "reported",
       "drivers": [
-        "Lewis Hamilton",
-        "Charles Leclerc",
-        "George Russell",
-        "Kimi Antonelli",
-        "Isack Hadjar",
-        "Max Verstappen",
-        "Lando Norris"
+        "Liam Lawson"
       ],
-      "headline": "Winners and losers from the Qatar GP",
-      "id": "story-2c13a6ceadc6470868a4",
-      "published_at": "2026-11-29T20:07:59Z",
+      "headline": "Liam Lawson points to 'very painful' experience as major regret highlighted | RacingNews365",
+      "id": "story-af9e4cd005b63dd9fbef",
+      "published_at": "2026-12-01T18:10:00Z",
       "sources": [
         {
-          "evidence_excerpt": "Loser: Ferrari (6th and 7th) Ferrari may not be too bothered about its result in Qatar after securing second place in the constructors\u2019 championship, which was the silver lining from what was",
+          "evidence_excerpt": "Article To news overview \u00a9 XPB Images Liam Lawson has described his experience at the Qatar Grand Prix as \"very painful\" due to the lack of overtaking opportunities around the track.",
           "evidence_excerpts": [
-            "Loser: Ferrari (6th and 7th) Ferrari may not be too bothered about its result in Qatar after securing second place in the constructors\u2019 championship, which was the silver lining from what was",
-            "- Eden Hannigan Loser: George Russell (2nd) George Russell really, really, really needed to beat Kimi Antonelli in a straight fight here.",
-            "- MB Winner: Kimi Antonelli (1st) A dominant victory in the end, maybe fortunate in the circumstances, but that\u2019s all part of the reason why Kimi Antonelli has already sealed this season\u2019s"
+            "Article To news overview \u00a9 XPB Images Liam Lawson has described his experience at the Qatar Grand Prix as \"very painful\" due to the lack of overtaking opportunities around the track.",
+            "\"I wasn't a part of that Vegas race, unfortunately,\" Lawson told media including RacingNews365 . \"I wish I was, because it was very painful when you're stuck behind cars.",
+            "You go from one end of the scale to the other when you go from Vegas to here. \"It's very, very tough to overtake here, so not straightforward.\""
           ],
-          "published_at": "2026-11-29T20:07:59Z",
-          "source_id": "the_race_f1",
-          "source_name": "The Race Formula 1",
-          "url": "https://www.the-race.com/formula-1/winners-and-losers-from-the-qatar-gp/"
-        }
-      ],
-      "summary": "The Race Formula 1: \u201cLoser: Ferrari (6th and 7th) Ferrari may not be too bothered about its result in Qatar after securing second place in the constructors\u2019 championship, which was the silver lining from what was\u201d\n\n\u201c- Eden Hannigan Loser: George Russell (2nd) George Russell really, really, really needed to beat Kimi Antonelli in a straight fight here.\u201d\n\n\u201c- MB Winner: Kimi Antonelli (1st) A dominant victory in the end, maybe fortunate in the circumstances, but that\u2019s all part of the reason why Kimi Antonelli has already sealed this season\u2019s\u201d",
-      "teams": [
-        "Ferrari",
-        "Mercedes",
-        "Red Bull",
-        "Racing Bulls",
-        "McLaren"
-      ],
-      "topic": "race",
-      "updated_at": "2026-11-29T20:27:41Z",
-      "why_it_matters": "This report adds context for the next race or a completed session. The race forecast is published separately at its scheduled checkpoint."
-    },
-    {
-      "attribution": "Reported claim",
-      "claim_type": "fact",
-      "confidence_label": "reported",
-      "drivers": [
-        "Charles Leclerc",
-        "Lewis Hamilton"
-      ],
-      "headline": "Charles Leclerc 'won't go into detail' as Ferrari issues team orders at Qatar GP",
-      "id": "story-c94a136de3678a923149",
-      "published_at": "2026-11-29T20:00:46Z",
-      "sources": [
-        {
-          "evidence_excerpt": "Charles Leclerc was told to hold position rather than have a late battle with Lewis Hamilton in Qatar.",
-          "evidence_excerpts": [
-            "Charles Leclerc was told to hold position rather than have a late battle with Lewis Hamilton in Qatar.",
-            "Closing in on the Briton once more in the closing stages, Leclerc asked: \u201cWhat do you want to do?\u201d, before being told outright to hold positions to the end.",
-            "\u201cI cannot go into the details, but there wasn\u2019t anything special about lap one,\u201d Leclerc said after the chequered flag. \u201cI did my part and I\u2019m happy.\u201d"
-          ],
-          "published_at": "2026-11-29T20:00:46Z",
-          "source_id": "planetf1",
-          "source_name": "PlanetF1",
-          "url": "https://www.planetf1.com/news/ferrari-team-orders-qatar-gp-lewis-hamilton-charles-leclerc"
-        }
-      ],
-      "summary": "PlanetF1: \u201cCharles Leclerc was told to hold position rather than have a late battle with Lewis Hamilton in Qatar.\u201d\n\n\u201cClosing in on the Briton once more in the closing stages, Leclerc asked: \u201cWhat do you want to do?\u201d, before being told outright to hold positions to the end.\u201d\n\n\u201c\u201cI cannot go into the details, but there wasn\u2019t anything special about lap one,\u201d Leclerc said after the chequered flag. \u201cI did my part and I\u2019m happy.\u201d\u201d",
-      "teams": [
-        "Ferrari"
-      ],
-      "topic": "race",
-      "updated_at": "2026-11-29T20:27:41Z",
-      "why_it_matters": "This report adds context for the next race or a completed session. The race forecast is published separately at its scheduled checkpoint."
-    },
-    {
-      "attribution": "Reported claim",
-      "claim_type": "fact",
-      "confidence_label": "reported",
-      "drivers": [
-        "Liam Lawson",
-        "Arvid Lindblad"
-      ],
-      "headline": "Liam Lawson offers Arvid Lindblad apology after 'rude' team-mate disaster | RacingNews365",
-      "id": "story-756405c1e43dbfca21ca",
-      "published_at": "2026-11-29T20:00:00Z",
-      "sources": [
-        {
-          "evidence_excerpt": "Article To news overview \u00a9 XPBimages Liam Lawson has offered an apology to Racing Bulls team-mate Arvid Lindblad following their opening lap clash in the Qatar Grand Prix - a move Lindblad",
-          "evidence_excerpts": [
-            "Article To news overview \u00a9 XPBimages Liam Lawson has offered an apology to Racing Bulls team-mate Arvid Lindblad following their opening lap clash in the Qatar Grand Prix - a move Lindblad",
-            "\"By the end of the corner, I was aware, but by then, I was already opening up the exit, but before that, I didn't honestly,\" Lawson explained to media, including RacingNews365 ,",
-            "his team-mate was \"rude.\" \"I don't think the Ferraris were really in the way; it is okay, it is what it is, and it is done now,\" Lindblad explained when presenting his"
-          ],
-          "published_at": "2026-11-29T20:00:00Z",
+          "published_at": "2026-12-01T18:10:00Z",
           "source_id": "racingnews365_f1",
           "source_name": "RacingNews365 Formula 1",
-          "url": "https://racingnews365.com/liam-lawson-offers-arvid-lindblad-apology-after-rude-team-mate-disaster"
+          "url": "https://racingnews365.com/liam-lawson-points-to-very-painful-experience-as-major-regret-highlighted"
         }
       ],
-      "summary": "RacingNews365 Formula 1: \u201cArticle To news overview \u00a9 XPBimages Liam Lawson has offered an apology to Racing Bulls team-mate Arvid Lindblad following their opening lap clash in the Qatar Grand Prix - a move Lindblad\u201d\n\n\u201c\"By the end of the corner, I was aware, but by then, I was already opening up the exit, but before that, I didn't honestly,\" Lawson explained to media, including RacingNews365 ,\u201d\n\n\u201chis team-mate was \"rude.\" \"I don't think the Ferraris were really in the way; it is okay, it is what it is, and it is done now,\" Lindblad explained when presenting his\u201d",
-      "teams": [
-        "Racing Bulls"
-      ],
-      "topic": "race",
-      "updated_at": "2026-11-29T20:27:41Z",
-      "why_it_matters": "This report adds context for the next race or a completed session. The race forecast is published separately at its scheduled checkpoint."
-    },
-    {
-      "attribution": "Reported claim",
-      "claim_type": "fact",
-      "confidence_label": "reported",
-      "drivers": [
-        "Lewis Hamilton",
-        "Charles Leclerc"
-      ],
-      "headline": "How Ferrari\u2019s drivers reacted to Qatar GP team orders after recent tension | Crash.net",
-      "id": "story-88fd3e4bbbbb17feca22",
-      "published_at": "2026-11-29T20:00:00Z",
-      "sources": [
-        {
-          "evidence_excerpt": "Lewis Hamilton & Charles Leclerc \u00a9 XPB Images Lewis Hamilton has defended Ferrari's decision to impose team orders in the closing stages of the Formula 1 Qatar Grand Prix, believing the Italian",
-          "evidence_excerpts": [
-            "Lewis Hamilton & Charles Leclerc \u00a9 XPB Images Lewis Hamilton has defended Ferrari's decision to impose team orders in the closing stages of the Formula 1 Qatar Grand Prix, believing the Italian",
-            "Lewis Hamilton \u00a9 XPB Images \u201cThe sole goal this weekend is that we need those points.",
-            "\u201cAt the end of the day, it was very clear the instructions that we'd had before the race. So it didn't come as a surprise."
-          ],
-          "published_at": "2026-11-29T20:00:00Z",
-          "source_id": "crash_f1",
-          "source_name": "Crash.net Formula 1",
-          "url": "https://www.crash.net/f1/news/1111550/1/how-ferraris-drivers-reacted-qatar-gp-team-orders-after-recent-tension"
-        }
-      ],
-      "summary": "Crash.net Formula 1: \u201cLewis Hamilton & Charles Leclerc \u00a9 XPB Images Lewis Hamilton has defended Ferrari's decision to impose team orders in the closing stages of the Formula 1 Qatar Grand Prix, believing the Italian\u201d\n\n\u201cLewis Hamilton \u00a9 XPB Images \u201cThe sole goal this weekend is that we need those points.\u201d\n\n\u201c\u201cAt the end of the day, it was very clear the instructions that we'd had before the race. So it didn't come as a surprise.\u201d",
-      "teams": [
-        "Ferrari"
-      ],
-      "topic": "race",
-      "updated_at": "2026-11-29T20:27:41Z",
-      "why_it_matters": "This report adds context for the next race or a completed session. The race forecast is published separately at its scheduled checkpoint."
-    },
-    {
-      "attribution": "Reported claim",
-      "claim_type": "fact",
-      "confidence_label": "reported",
-      "drivers": [
-        "Lewis Hamilton",
-        "Charles Leclerc"
-      ],
-      "headline": "Lewis Hamilton issues \u2018not my problem\u2019 response after Charles Leclerc request | RacingNews365",
-      "id": "story-dbc3710496c716317de9",
-      "published_at": "2026-11-29T19:30:00Z",
-      "sources": [
-        {
-          "evidence_excerpt": "Article To news overview \u00a9 XPB Images Lewis Hamilton has given a blunt \"not my problem\" response after Charles Leclerc questioned Ferrari's team orders over the radio during the Qatar Grand Prix.",
-          "evidence_excerpts": [
-            "Article To news overview \u00a9 XPB Images Lewis Hamilton has given a blunt \"not my problem\" response after Charles Leclerc questioned Ferrari's team orders over the radio during the Qatar Grand Prix.",
-            "There was no plan of not supposed to back off when he goes off, so that's not my problem.",
-            "I struggled massively with the balance in the last stint. \"And, yeah, this is the least exciting race, I think, of the year.\""
-          ],
-          "published_at": "2026-11-29T19:30:00Z",
-          "source_id": "racingnews365_f1",
-          "source_name": "RacingNews365 Formula 1",
-          "url": "https://racingnews365.com/lewis-hamilton-issues-not-my-problem-response-after-charles-leclerc-request"
-        }
-      ],
-      "summary": "RacingNews365 Formula 1: \u201cArticle To news overview \u00a9 XPB Images Lewis Hamilton has given a blunt \"not my problem\" response after Charles Leclerc questioned Ferrari's team orders over the radio during the Qatar Grand Prix.\u201d\n\n\u201cThere was no plan of not supposed to back off when he goes off, so that's not my problem.\u201d\n\n\u201cI struggled massively with the balance in the last stint. \"And, yeah, this is the least exciting race, I think, of the year.\"\u201d",
-      "teams": [
-        "Ferrari"
-      ],
-      "topic": "race",
-      "updated_at": "2026-11-29T20:27:41Z",
-      "why_it_matters": "This report adds context for the next race or a completed session. The race forecast is published separately at its scheduled checkpoint."
-    },
-    {
-      "attribution": "Reported claim",
-      "claim_type": "fact",
-      "confidence_label": "reported",
-      "drivers": [
-        "Kimi Antonelli",
-        "George Russell"
-      ],
-      "headline": "Why Kimi Antonelli twice offered to give up Qatar GP win - and George Russell\u2019s response | Crash.net",
-      "id": "story-a5fd7f540d66c9abc670",
-      "published_at": "2026-11-29T19:16:30Z",
-      "sources": [
-        {
-          "evidence_excerpt": "Antonelli offered to cede victory to Russell Andrea Kimi Antonelli has explained why he offered to give up victory at the Qatar Grand Prix to his Mercedes Formula 1 team-mate George Russell.",
-          "evidence_excerpts": [
-            "Antonelli offered to cede victory to Russell Andrea Kimi Antonelli has explained why he offered to give up victory at the Qatar Grand Prix to his Mercedes Formula 1 team-mate George Russell.",
-            "\u201cObviously, as a team, we're trying to help George for the championship, and we know how important it is for the team as well,\" Antonelli said.",
-            "Antonelli took his 10th win of 2026 Asked whether he would have accepted Antonelli letting him through to win, Russell simply replied: \u201cNo."
-          ],
-          "published_at": "2026-11-29T19:16:30Z",
-          "source_id": "crash_f1",
-          "source_name": "Crash.net Formula 1",
-          "url": "https://www.crash.net/f1/news/1111549/1/why-kimi-antonelli-twice-offered-give-qatar-gp-win-and-george-russells-response"
-        }
-      ],
-      "summary": "Crash.net Formula 1: \u201cAntonelli offered to cede victory to Russell Andrea Kimi Antonelli has explained why he offered to give up victory at the Qatar Grand Prix to his Mercedes Formula 1 team-mate George Russell.\u201d\n\n\u201c\u201cObviously, as a team, we're trying to help George for the championship, and we know how important it is for the team as well,\" Antonelli said.\u201d\n\n\u201cAntonelli took his 10th win of 2026 Asked whether he would have accepted Antonelli letting him through to win, Russell simply replied: \u201cNo.\u201d",
-      "teams": [
-        "Mercedes"
-      ],
-      "topic": "race",
-      "updated_at": "2026-11-29T20:27:41Z",
-      "why_it_matters": "This report adds context for the next race or a completed session. The race forecast is published separately at its scheduled checkpoint."
-    },
-    {
-      "attribution": "Unconfirmed claim",
-      "claim_type": "fact",
-      "confidence_label": "unconfirmed",
-      "drivers": [
-        "Lance Stroll"
-      ],
-      "headline": "Aston Martin handed significant F1 penalty after injury-risking incident | RacingNews365",
-      "id": "story-3e1bac90fd20880f6637",
-      "published_at": "2026-11-29T19:07:00Z",
-      "sources": [
-        {
-          "evidence_excerpt": "Article To news overview \u00a9 XPB Images Aston Martin have been handed a \u20ac30,000 fine by F1 stewards, \u20ac20,000 of which is suspended for 12 months, for an unsafe pit-stop involving Lance",
-          "evidence_excerpts": [
-            "Article To news overview \u00a9 XPB Images Aston Martin have been handed a \u20ac30,000 fine by F1 stewards, \u20ac20,000 of which is suspended for 12 months, for an unsafe pit-stop involving Lance",
-            "The stewards felt that given the incident could have \"resulted in an injury to a pit crew member, a significant penalty is warranted.\"",
-            "\u20ac20,000 of the fine being suspended for 12 months means Aston Martin must pay \u20ac10,000 for the incident, and will not need to pay the remaining two-thirds unless a similar incident occurs"
-          ],
-          "published_at": "2026-11-29T19:07:00Z",
-          "source_id": "racingnews365_f1",
-          "source_name": "RacingNews365 Formula 1",
-          "url": "https://racingnews365.com/aston-martin-handed-significant-f1-penalty-after-injury-risking-incident"
-        }
-      ],
-      "summary": "RacingNews365 Formula 1: \u201cArticle To news overview \u00a9 XPB Images Aston Martin have been handed a \u20ac30,000 fine by F1 stewards, \u20ac20,000 of which is suspended for 12 months, for an unsafe pit-stop involving Lance\u201d\n\n\u201cThe stewards felt that given the incident could have \"resulted in an injury to a pit crew member, a significant penalty is warranted.\"\u201d\n\n\u201c\u20ac20,000 of the fine being suspended for 12 months means Aston Martin must pay \u20ac10,000 for the incident, and will not need to pay the remaining two-thirds unless a similar incident occurs\u201d",
-      "teams": [
-        "Aston Martin"
-      ],
-      "topic": "penalty",
-      "updated_at": "2026-11-29T20:27:41Z",
-      "why_it_matters": "Official decisions can affect eligibility, classification or the starting grid. Check the cited decision and subsequent amendments."
-    },
-    {
-      "attribution": "Unconfirmed claim",
-      "claim_type": "fact",
-      "confidence_label": "unconfirmed",
-      "drivers": [
-        "Toto Wolff",
-        "George Russell",
-        "Andrea Kimi Antonelli"
-      ],
-      "headline": "Wolff explains why he told Russell and Antonelli to stop racing each other \u2013 RaceFans",
-      "id": "story-abb157509f83458ba755",
-      "published_at": "2026-11-29T19:04:33Z",
-      "sources": [
-        {
-          "evidence_excerpt": "Mercedes team principal Toto Wolff ordered both his drivers to stop fighting during the Qatar Grand Prix.",
-          "evidence_excerpts": [
-            "Mercedes team principal Toto Wolff ordered both his drivers to stop fighting during the Qatar Grand Prix.",
-            "Wolff came on the radio soon afterwards, telling his drivers \u201cenough racing\u201d. Wolff said the team originally agreed to allow the drivers to fight for position.",
-            "\u201cGeorge had massive damage from debris,\u201d said Wolff. \u201cI mean, it looked like it could have almost been a second a lap. \u201cIt looked like something\u2019s exploded below the below the floor."
-          ],
-          "published_at": "2026-11-29T19:04:33Z",
-          "source_id": "racefans_f1",
-          "source_name": "RaceFans Formula 1",
-          "url": "https://www.racefans.net/2026/11/29/wolff-explains-why-he-told-russell-and-antonelli-to-stop-racing-each-other/"
-        }
-      ],
-      "summary": "RaceFans Formula 1: \u201cMercedes team principal Toto Wolff ordered both his drivers to stop fighting during the Qatar Grand Prix.\u201d\n\n\u201cWolff came on the radio soon afterwards, telling his drivers \u201cenough racing\u201d. Wolff said the team originally agreed to allow the drivers to fight for position.\u201d\n\n\u201c\u201cGeorge had massive damage from debris,\u201d said Wolff. \u201cI mean, it looked like it could have almost been a second a lap. \u201cIt looked like something\u2019s exploded below the below the floor.\u201d",
-      "teams": [
-        "Mercedes"
-      ],
-      "topic": "race",
-      "updated_at": "2026-11-29T20:27:41Z",
-      "why_it_matters": "This report adds context for the next race or a completed session. The race forecast is published separately at its scheduled checkpoint."
-    },
-    {
-      "attribution": "Reported claim",
-      "claim_type": "fact",
-      "confidence_label": "reported",
-      "drivers": [
-        "Max Verstappen",
-        "Isack Hadjar"
-      ],
-      "headline": "Max Verstappen reveals major Red Bull damage after Isack Hadjar incident | RacingNews365",
-      "id": "story-5d129ee4d2eac21f6789",
-      "published_at": "2026-11-29T19:00:00Z",
-      "sources": [
-        {
-          "evidence_excerpt": "Article To news overview Max Verstappen has defended Red Bull's decision to swap him and Isack Hadjar early in the Qatar Grand Prix, revealing the clash left his RB22 with substantial damage",
-          "evidence_excerpts": [
-            "Article To news overview Max Verstappen has defended Red Bull's decision to swap him and Isack Hadjar early in the Qatar Grand Prix, revealing the clash left his RB22 with substantial damage",
-            "I had Isack in front of me go off, and he punctured basically half of my car.",
-            "\"Yeah, I mean, he was struggling with the front wing, I think,\" added Verstappen. \"But, yeah, I think that was probably from lap one."
-          ],
-          "published_at": "2026-11-29T19:00:00Z",
-          "source_id": "racingnews365_f1",
-          "source_name": "RacingNews365 Formula 1",
-          "url": "https://racingnews365.com/max-verstappen-defends-red-bull-decision-as-major-damage-revealed"
-        }
-      ],
-      "summary": "RacingNews365 Formula 1: \u201cArticle To news overview Max Verstappen has defended Red Bull's decision to swap him and Isack Hadjar early in the Qatar Grand Prix, revealing the clash left his RB22 with substantial damage\u201d\n\n\u201cI had Isack in front of me go off, and he punctured basically half of my car.\u201d\n\n\u201c\"Yeah, I mean, he was struggling with the front wing, I think,\" added Verstappen. \"But, yeah, I think that was probably from lap one.\u201d",
+      "summary": "RacingNews365 Formula 1: \u201cArticle To news overview \u00a9 XPB Images Liam Lawson has described his experience at the Qatar Grand Prix as \"very painful\" due to the lack of overtaking opportunities around the track.\u201d\n\n\u201c\"I wasn't a part of that Vegas race, unfortunately,\" Lawson told media including RacingNews365 . \"I wish I was, because it was very painful when you're stuck behind cars.\u201d\n\n\u201cYou go from one end of the scale to the other when you go from Vegas to here. \"It's very, very tough to overtake here, so not straightforward.\"\u201d",
       "teams": [
         "Red Bull"
       ],
       "topic": "race",
-      "updated_at": "2026-11-29T20:27:41Z",
+      "updated_at": "2026-12-02T02:12:30Z",
       "why_it_matters": "This report adds context for the next race or a completed session. The race forecast is published separately at its scheduled checkpoint."
+    },
+    {
+      "attribution": "Reported claim",
+      "claim_type": "fact",
+      "confidence_label": "reported",
+      "drivers": [
+        "Allan McNish",
+        "Nico H\u00fclkenberg",
+        "Gabriel Bortoleto",
+        "Ollie Bearman"
+      ],
+      "headline": "Audi issue solemn vow ahead of multi-million-dollar F1 showdown | RacingNews365",
+      "id": "story-06360547bf1f000e4104",
+      "published_at": "2026-12-01T17:20:00Z",
+      "sources": [
+        {
+          "evidence_excerpt": "Article To news overview \u00a9 XPBimages Audi racing director Allan McNish has pledged that the team will fight to the end for seventh place in the constructors' championship, with the battle against",
+          "evidence_excerpts": [
+            "Article To news overview \u00a9 XPBimages Audi racing director Allan McNish has pledged that the team will fight to the end for seventh place in the constructors' championship, with the battle against",
+            "Audi sits eighth in the standings on 29 points, two points adrift of Haas on 31, heading into the campaign finale at the Yas Marina Circuit.",
+            "have been across the campaign. McNish turned his attention to that very job still at hand, adding: \"Our immediate focus, however, is on getting the job done in Abu Dhabi: seventh place"
+          ],
+          "published_at": "2026-12-01T17:20:00Z",
+          "source_id": "racingnews365_f1",
+          "source_name": "RacingNews365 Formula 1",
+          "url": "https://racingnews365.com/audi-issue-solemn-vow-ahead-of-multi-million-dollar-f1-showdown"
+        }
+      ],
+      "summary": "RacingNews365 Formula 1: \u201cArticle To news overview \u00a9 XPBimages Audi racing director Allan McNish has pledged that the team will fight to the end for seventh place in the constructors' championship, with the battle against\u201d\n\n\u201cAudi sits eighth in the standings on 29 points, two points adrift of Haas on 31, heading into the campaign finale at the Yas Marina Circuit.\u201d\n\n\u201chave been across the campaign. McNish turned his attention to that very job still at hand, adding: \"Our immediate focus, however, is on getting the job done in Abu Dhabi: seventh place\u201d",
+      "teams": [
+        "Audi",
+        "Haas"
+      ],
+      "topic": "race",
+      "updated_at": "2026-12-02T02:12:30Z",
+      "why_it_matters": "This report adds context for the next race or a completed session. The race forecast is published separately at its scheduled checkpoint."
+    },
+    {
+      "attribution": "Reported claim",
+      "claim_type": "analysis",
+      "confidence_label": "reported",
+      "drivers": [],
+      "headline": "What this major Liberty change really means for F1",
+      "id": "story-36470d0d958343565f39",
+      "published_at": "2026-12-01T17:10:30Z",
+      "sources": [
+        {
+          "evidence_excerpt": "Liberty Media president and CEO Derek Chang says the company's determination to keep investing in Formula 1 was behind a recent change of voting power within the organisation - rather than lining",
+          "evidence_excerpts": [
+            "Liberty Media president and CEO Derek Chang says the company's determination to keep investing in Formula 1 was behind a recent change of voting power within the organisation - rather than lining",
+            "By removing the possibility of anyone else getting influence, Liberty Media has given itself long-term guarantees about its control that means it can commit without qualms to investing for the long term.",
+            "It is also a clear indication that Liberty Media's focus is on continuing to grow the business rather than look for an imminent sale."
+          ],
+          "published_at": "2026-12-01T17:10:30Z",
+          "source_id": "the_race_f1",
+          "source_name": "The Race Formula 1",
+          "url": "https://www.the-race.com/business/what-this-major-liberty-change-really-means-for-f1/"
+        }
+      ],
+      "summary": "The Race Formula 1: \u201cLiberty Media president and CEO Derek Chang says the company's determination to keep investing in Formula 1 was behind a recent change of voting power within the organisation - rather than lining\u201d\n\n\u201cBy removing the possibility of anyone else getting influence, Liberty Media has given itself long-term guarantees about its control that means it can commit without qualms to investing for the long term.\u201d\n\n\u201cIt is also a clear indication that Liberty Media's focus is on continuing to grow the business rather than look for an imminent sale.\u201d",
+      "teams": [],
+      "topic": "general",
+      "updated_at": "2026-12-02T02:12:30Z",
+      "why_it_matters": "This report provides season context. Its cited evidence should be read alongside subsequent updates."
+    },
+    {
+      "attribution": "Unconfirmed claim",
+      "claim_type": "unconfirmed",
+      "confidence_label": "unconfirmed",
+      "drivers": [
+        "Toto Wolff",
+        "Colton Herta"
+      ],
+      "headline": "Toto Wolff blasts potential Cadillac F1 sale as Colton Herta receives apology",
+      "id": "story-1d20dbb86a141587baf6",
+      "published_at": "2026-12-01T17:01:05Z",
+      "sources": [
+        {
+          "evidence_excerpt": "Toto Wolff tees off on potential Cadillac F1 sale The possibility of a sale of shares in the Cadillac F1 team has left Mercedes team boss Toto Wolff far from impressed.",
+          "evidence_excerpts": [
+            "Toto Wolff tees off on potential Cadillac F1 sale The possibility of a sale of shares in the Cadillac F1 team has left Mercedes team boss Toto Wolff far from impressed.",
+            "Speculation over the majority shareholding of TWG Global in Formula 1\u2019s newest team continues to generate attention.",
+            "The Austrian has said the possibility of a sale is exactly what F1 was seeking to avoid when the Cadillac entry was being held at arm\u2019s length before final approval."
+          ],
+          "published_at": "2026-12-01T17:01:05Z",
+          "source_id": "planetf1",
+          "source_name": "PlanetF1",
+          "url": "https://www.planetf1.com/news/toto-wolff-cadillac-f1-sale-rumours-will-buxton-colton-herta"
+        }
+      ],
+      "summary": "PlanetF1: \u201cToto Wolff tees off on potential Cadillac F1 sale The possibility of a sale of shares in the Cadillac F1 team has left Mercedes team boss Toto Wolff far from impressed.\u201d\n\n\u201cSpeculation over the majority shareholding of TWG Global in Formula 1\u2019s newest team continues to generate attention.\u201d\n\n\u201cThe Austrian has said the possibility of a sale is exactly what F1 was seeking to avoid when the Cadillac entry was being held at arm\u2019s length before final approval.\u201d",
+      "teams": [
+        "Cadillac"
+      ],
+      "topic": "driver_market",
+      "updated_at": "2026-12-02T02:12:30Z",
+      "why_it_matters": "Driver and personnel developments can affect future team plans. Reported negotiations remain uncertain until announced."
+    },
+    {
+      "attribution": "Reported claim",
+      "claim_type": "analysis",
+      "confidence_label": "reported",
+      "drivers": [
+        "Ollie Bearman"
+      ],
+      "headline": "Ollie Bearman hits out at Haas after losing crucial point to Audi in Qatar GP | Crash.net",
+      "id": "story-a2ea5155ae239278edcb",
+      "published_at": "2026-12-01T17:00:00Z",
+      "sources": [
+        {
+          "evidence_excerpt": "Ollie Bearman \u00a9 XPB Images Ollie Bearman has warned Haas that they will get \u201ceaten alive\u201d in future Formula 1 constructors' championship battles if they continue making mistakes like those at the",
+          "evidence_excerpts": [
+            "Ollie Bearman \u00a9 XPB Images Ollie Bearman has warned Haas that they will get \u201ceaten alive\u201d in future Formula 1 constructors' championship battles if they continue making mistakes like those at the",
+            "\u201cI was so annoyed during that race because we got ourselves undercut, which is the only thing we needed not to do today,\u201d Bearman explained to the media after the Qatar Grand",
+            "\u201cIf we continue to do performances like this, then we\u2019re going to get eaten alive."
+          ],
+          "published_at": "2026-12-01T17:00:00Z",
+          "source_id": "crash_f1",
+          "source_name": "Crash.net Formula 1",
+          "url": "https://www.crash.net/f1/news/1111772/1/ollie-bearman-hits-out-haas-after-losing-crucial-point-audi-qatar-gp"
+        }
+      ],
+      "summary": "Crash.net Formula 1: \u201cOllie Bearman \u00a9 XPB Images Ollie Bearman has warned Haas that they will get \u201ceaten alive\u201d in future Formula 1 constructors' championship battles if they continue making mistakes like those at the\u201d\n\n\u201c\u201cI was so annoyed during that race because we got ourselves undercut, which is the only thing we needed not to do today,\u201d Bearman explained to the media after the Qatar Grand\u201d\n\n\u201c\u201cIf we continue to do performances like this, then we\u2019re going to get eaten alive.\u201d",
+      "teams": [
+        "Haas",
+        "Audi"
+      ],
+      "topic": "race",
+      "updated_at": "2026-12-02T02:12:30Z",
+      "why_it_matters": "This report adds context for the next race or a completed session. The race forecast is published separately at its scheduled checkpoint."
+    },
+    {
+      "attribution": "Reported claim",
+      "claim_type": "fact",
+      "confidence_label": "reported",
+      "drivers": [
+        "Fernando Alonso",
+        "Sebastian Vettel",
+        "Mark Webber",
+        "Lewis Hamilton"
+      ],
+      "headline": "Fernando Alonso watches F1 title hopes crumble in excruciating fashion | RacingNews365",
+      "id": "story-205e33714a8be14b72f4",
+      "published_at": "2026-12-01T16:30:00Z",
+      "sources": [
+        {
+          "evidence_excerpt": "Sebastian Vettel claimed his maiden Formula 1 drivers' championship at the end of the race, converting pole position into a lights-to-flag victory that completed one of the most dramatic title turnarounds the",
+          "evidence_excerpts": [
+            "Sebastian Vettel claimed his maiden Formula 1 drivers' championship at the end of the race, converting pole position into a lights-to-flag victory that completed one of the most dramatic title turnarounds the",
+            "But the championship was effectively settled by Ferrari's strategy call on Alonso, who needed only a top-two finish to be champion regardless of what happened behind him.",
+            "an undercut threat against Alonso. Ferrari reacted by calling Alonso in on lap 15 purely to cover Webber's position, but the stop dropped the Spaniard directly behind Vitaly Petrov and Nico Rosberg,"
+          ],
+          "published_at": "2026-12-01T16:30:00Z",
+          "source_id": "racingnews365_f1",
+          "source_name": "RacingNews365 Formula 1",
+          "url": "https://racingnews365.com/fernando-alonso-watches-f1-title-hopes-crumble-in-excruciating-fashion"
+        }
+      ],
+      "summary": "RacingNews365 Formula 1: \u201cSebastian Vettel claimed his maiden Formula 1 drivers' championship at the end of the race, converting pole position into a lights-to-flag victory that completed one of the most dramatic title turnarounds the\u201d\n\n\u201cBut the championship was effectively settled by Ferrari's strategy call on Alonso, who needed only a top-two finish to be champion regardless of what happened behind him.\u201d\n\n\u201can undercut threat against Alonso. Ferrari reacted by calling Alonso in on lap 15 purely to cover Webber's position, but the stop dropped the Spaniard directly behind Vitaly Petrov and Nico Rosberg,\u201d",
+      "teams": [
+        "Ferrari",
+        "Red Bull"
+      ],
+      "topic": "race",
+      "updated_at": "2026-12-02T02:12:30Z",
+      "why_it_matters": "This report adds context for the next race or a completed session. The race forecast is published separately at its scheduled checkpoint."
+    },
+    {
+      "attribution": "Reported claim",
+      "claim_type": "fact",
+      "confidence_label": "reported",
+      "drivers": [
+        "Kimi Antonelli",
+        "Max Verstappen",
+        "Toto Wolff"
+      ],
+      "headline": "Kimi Antonelli\u2019s hopes of racing alongside Max Verstappen addressed by Toto Wolff | Crash.net",
+      "id": "story-da8c3c4b554456515fbb",
+      "published_at": "2026-12-01T16:00:00Z",
+      "sources": [
+        {
+          "evidence_excerpt": "Kimi Antonelli & Max Verstappen \u00a9 XPB Images Mercedes team principal Toto Wolff has given Kimi Antonelli permission to race alongside Max Verstappen at the N\u00fcrburgring Nordschleife.",
+          "evidence_excerpts": [
+            "Kimi Antonelli & Max Verstappen \u00a9 XPB Images Mercedes team principal Toto Wolff has given Kimi Antonelli permission to race alongside Max Verstappen at the N\u00fcrburgring Nordschleife.",
+            "Toto Wolff & Kimi Antonelli \u201cWell, they don't need to convince me about the Nordschleife,\u201d Wolff told the media after the Qatar Grand Prix.",
+            "\u201cIt's the best track in the world, and I like it a lot. So if Kimi wants to race with Max on the Nordschleife, he can do that."
+          ],
+          "published_at": "2026-12-01T16:00:00Z",
+          "source_id": "crash_f1",
+          "source_name": "Crash.net Formula 1",
+          "url": "https://www.crash.net/f1/news/1111767/1/kimi-antonellis-hopes-racing-alongside-max-verstappen-addressed-toto-wolff"
+        }
+      ],
+      "summary": "Crash.net Formula 1: \u201cKimi Antonelli & Max Verstappen \u00a9 XPB Images Mercedes team principal Toto Wolff has given Kimi Antonelli permission to race alongside Max Verstappen at the N\u00fcrburgring Nordschleife.\u201d\n\n\u201cToto Wolff & Kimi Antonelli \u201cWell, they don't need to convince me about the Nordschleife,\u201d Wolff told the media after the Qatar Grand Prix.\u201d\n\n\u201c\u201cIt's the best track in the world, and I like it a lot. So if Kimi wants to race with Max on the Nordschleife, he can do that.\u201d",
+      "teams": [
+        "Mercedes",
+        "Red Bull"
+      ],
+      "topic": "driver_market",
+      "updated_at": "2026-12-02T02:12:30Z",
+      "why_it_matters": "Driver and personnel developments can affect future team plans. Reported negotiations remain uncertain until announced."
+    },
+    {
+      "attribution": "Reported claim",
+      "claim_type": "fact",
+      "confidence_label": "reported",
+      "drivers": [
+        "Sergio Perez",
+        "Lance Stroll"
+      ],
+      "headline": "FIA review reinforces F1 start procedures after frightening marshal incident | RacingNews365",
+      "id": "story-c54662e9a5f5d2132e6c",
+      "published_at": "2026-12-01T15:35:00Z",
+      "sources": [
+        {
+          "evidence_excerpt": "Article To news overview The FIA has reinforced its Formula 1 start procedures after an errant marshal was spotted alongside the cars on the grid as the lights went out at the",
+          "evidence_excerpts": [
+            "Article To news overview The FIA has reinforced its Formula 1 start procedures after an errant marshal was spotted alongside the cars on the grid as the lights went out at the",
+            "The Lusail International Circuit and its officials were subsequently informed, and the incident has been reviewed with the track.",
+            "As a result, the associated protocols have been reinforced to prevent a similar scenario from taking place in the future."
+          ],
+          "published_at": "2026-12-01T15:35:00Z",
+          "source_id": "racingnews365_f1",
+          "source_name": "RacingNews365 Formula 1",
+          "url": "https://racingnews365.com/fia-review-reinforces-f1-start-procedures-after-frightening-marshal-incident"
+        }
+      ],
+      "summary": "RacingNews365 Formula 1: \u201cArticle To news overview The FIA has reinforced its Formula 1 start procedures after an errant marshal was spotted alongside the cars on the grid as the lights went out at the\u201d\n\n\u201cThe Lusail International Circuit and its officials were subsequently informed, and the incident has been reviewed with the track.\u201d\n\n\u201cAs a result, the associated protocols have been reinforced to prevent a similar scenario from taking place in the future.\u201d",
+      "teams": [],
+      "topic": "regulations",
+      "updated_at": "2026-12-02T02:12:30Z",
+      "why_it_matters": "Sporting or technical rule changes can affect team decisions. Check the cited document for scope and implementation dates."
     }
   ],
-  "next_check_at": "2026-12-01T20:27:41Z",
+  "next_check_at": "2026-12-04T02:12:30Z",
   "provider": "deepseek",
   "schema_version": "2.0",
-  "sources_checked": 7,
+  "sources_checked": 6,
   "status": "published",
-  "summary": "11 sourced F1 updates. Open each report for evidence and context.",
-  "updated_at": "2026-11-29T20:27:41Z"
+  "summary": "12 sourced F1 updates. Open each report for evidence and context.",
+  "updated_at": "2026-12-02T02:12:30Z"
 }
