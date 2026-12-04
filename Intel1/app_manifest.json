@@ -95,7 +95,7 @@
     {
       "content_type": "application/json",
       "name": "current_standings.json",
-      "sha256": "280b9202cd1eed09e29a4bf43fed632d36d3dccd43a15d1affc31e50113f4cac",
+      "sha256": "e16ce05cdb9295fcd12b9c6df92a61131a03f1c2d1e6a71299646afedbb134e5",
       "updated_at": "2026-11-29T20:27:41Z",
       "url": "https://www.zhenchyi.com/Intel1/current_standings.json"
     },
@@ -116,9 +116,9 @@
   ],
   "freshness_timestamp": "2026-10-19T06:12:48Z",
   "last_successful_full_run_at": "2026-10-19T06:12:48Z",
-  "publication_id": "d992fe6fc943c27c7177ac58430a7014a370219035353d9a8813f480173ea814",
+  "publication_id": "f7472283e538f5def5975ecb387e919228ea0d9150dae0e1d6dfdfc81e77f329",
   "run_id": "67b199fe-6d63-47f1-93d3-94a7384f6833",
   "schema_version": "1.1",
-  "updated_at": "2026-12-04T07:53:04Z",
+  "updated_at": "2026-12-04T20:45:17Z",
   "weekend_id": "2026-r18-united-states-grand-prix"
 }
