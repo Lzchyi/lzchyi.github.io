@@ -1,5 +1,468 @@
 [
   {
+    "brief_id": "news-b003f262fc24156c2ad9",
+    "checked_at": "2026-12-04T07:52:35Z",
+    "coverage_note": "Some sources could not be checked. These reports reflect the linked evidence that was available.",
+    "coverage_status": "partial",
+    "failed_sources": [
+      {
+        "source_id": "autosport_f1",
+        "source_name": "Autosport Formula 1"
+      },
+      {
+        "source_id": "bbc_sport_f1",
+        "source_name": "BBC Sport Formula 1"
+      },
+      {
+        "source_id": "espn_f1",
+        "source_name": "ESPN Formula 1"
+      },
+      {
+        "source_id": "fia_f1_2026_documents",
+        "source_name": "FIA Formula One 2026 Decision Documents"
+      },
+      {
+        "source_id": "formula1_official_latest",
+        "source_name": "Formula 1 Official Latest"
+      },
+      {
+        "source_id": "guardian_formula_one",
+        "source_name": "The Guardian Formula One"
+      },
+      {
+        "source_id": "motorsport_f1",
+        "source_name": "Motorsport.com Formula 1"
+      },
+      {
+        "source_id": "pirelli_formula1_tag",
+        "source_name": "Pirelli Formula 1 Tag"
+      },
+      {
+        "source_id": "racer_f1",
+        "source_name": "RACER Formula 1"
+      },
+      {
+        "source_id": "reuters_formula1",
+        "source_name": "Reuters Formula 1"
+      }
+    ],
+    "headline": "Final F1 car upgrades revealed as three teams bring developments to Abu Dhabi GP | RacingNews365",
+    "is_preview": false,
+    "items": [
+      {
+        "attribution": "Reported claim",
+        "claim_type": "fact",
+        "confidence_label": "reported",
+        "drivers": [
+          "Verstappen"
+        ],
+        "headline": "Final F1 car upgrades revealed as three teams bring developments to Abu Dhabi GP | RacingNews365",
+        "id": "story-815f60bd34e28520f6c8",
+        "published_at": "2026-12-04T07:45:00Z",
+        "sources": [
+          {
+            "evidence_excerpt": "Article To news overview \u00a9 XPB Images Mercedes, Red Bull and Audi have brought the final aerodynamic updates of the 2026 season to the Abu Dhabi Grand Prix.",
+            "evidence_excerpts": [
+              "Article To news overview \u00a9 XPB Images Mercedes, Red Bull and Audi have brought the final aerodynamic updates of the 2026 season to the Abu Dhabi Grand Prix.",
+              "Mercedes, already crowned constructors' champion with 709 points, has reprofiled its front wing endplate and removed the flap tip winglets.",
+              "With all three updates arriving at the final round, they are understood to double as data-gathering exercises, giving engineers real-track correlation data to validate wind tunnel and simulation work before concepts are"
+            ],
+            "published_at": "2026-12-04T07:45:00Z",
+            "source_id": "racingnews365_f1",
+            "source_name": "RacingNews365 Formula 1",
+            "url": "https://racingnews365.com/final-f1-car-upgrades-revealed-as-three-teams-bring-developments-to-abu-dhabi-gp"
+          }
+        ],
+        "summary": "RacingNews365 Formula 1: \u201cArticle To news overview \u00a9 XPB Images Mercedes, Red Bull and Audi have brought the final aerodynamic updates of the 2026 season to the Abu Dhabi Grand Prix.\u201d\n\n\u201cMercedes, already crowned constructors' champion with 709 points, has reprofiled its front wing endplate and removed the flap tip winglets.\u201d\n\n\u201cWith all three updates arriving at the final round, they are understood to double as data-gathering exercises, giving engineers real-track correlation data to validate wind tunnel and simulation work before concepts are\u201d",
+        "teams": [
+          "Mercedes",
+          "Red Bull",
+          "Audi"
+        ],
+        "topic": "technical",
+        "updated_at": "2026-12-04T07:52:35Z",
+        "why_it_matters": "Technical changes can affect car performance and development priorities. Competitive gains require evidence from track running."
+      },
+      {
+        "attribution": "Reported claim",
+        "claim_type": "analysis",
+        "confidence_label": "reported",
+        "drivers": [
+          "Charles Leclerc",
+          "Lewis Hamilton"
+        ],
+        "headline": "Ferrari set for crucial Abu Dhabi experiements ahead of key F1 2027 decisions | RacingNews365",
+        "id": "story-518363a173e04c9a26c1",
+        "published_at": "2026-12-04T07:30:00Z",
+        "sources": [
+          {
+            "evidence_excerpt": "precisely, its various mechanical installations. [Article continues below] Grand Prix Abu Dhabi GP News Results Winners Ferrari's plan for Abu Dhabi According to information gathered in the Lusail paddock, Ferrari will carry",
+            "evidence_excerpts": [
+              "precisely, its various mechanical installations. [Article continues below] Grand Prix Abu Dhabi GP News Results Winners Ferrari's plan for Abu Dhabi According to information gathered in the Lusail paddock, Ferrari will carry",
+              "out several setup measurements at Yas Marina, despite not introducing any new components.",
+              "These will include ride heights and aerodynamic pressures at specific points around the car, all of which will help with the final definition of the SF-27 or SF-80 \u2013 two of the"
+            ],
+            "published_at": "2026-12-04T07:30:00Z",
+            "source_id": "racingnews365_f1",
+            "source_name": "RacingNews365 Formula 1",
+            "url": "https://racingnews365.com/ferrari-set-for-crucial-abu-dhabi-experiements-ahead-of-key-f1-2027-decisions"
+          }
+        ],
+        "summary": "RacingNews365 Formula 1: \u201cprecisely, its various mechanical installations. [Article continues below] Grand Prix Abu Dhabi GP News Results Winners Ferrari's plan for Abu Dhabi According to information gathered in the Lusail paddock, Ferrari will carry\u201d\n\n\u201cout several setup measurements at Yas Marina, despite not introducing any new components.\u201d\n\n\u201cThese will include ride heights and aerodynamic pressures at specific points around the car, all of which will help with the final definition of the SF-27 or SF-80 \u2013 two of the\u201d",
+        "teams": [
+          "Ferrari"
+        ],
+        "topic": "technical",
+        "updated_at": "2026-12-04T07:52:35Z",
+        "why_it_matters": "Technical changes can affect car performance and development priorities. Competitive gains require evidence from track running."
+      },
+      {
+        "attribution": "Reported claim",
+        "claim_type": "fact",
+        "confidence_label": "reported",
+        "drivers": [
+          "Lewis Hamilton",
+          "Kimi Antonelli",
+          "Max Verstappen",
+          "Alex Albon",
+          "Nico Hulkenberg",
+          "Fernando Alonso"
+        ],
+        "headline": "Lewis Hamilton reveals inside look at 2026 F1 drivers' dinner in Abu Dhabi",
+        "id": "story-5ca59644909c0692b2c7",
+        "published_at": "2026-12-04T07:11:20Z",
+        "sources": [
+          {
+            "evidence_excerpt": "Lewis Hamilton has given fans a glimpse inside the annual F1 drivers' dinner...",
+            "evidence_excerpts": [
+              "Lewis Hamilton has given fans a glimpse inside the annual F1 drivers' dinner...",
+              "Even who would pay the bill was sorted before the Abu Dhabi, with F1 2026 champion-elect Kimi Antonelli saying he\u2019d cover it with the \u201cbonus\u201d for winning the world title.",
+              "Several drivers, though, were missing. Verstappen and Nico Hulkenberg weren\u2019t present; neither was Fernando Alonso, who missed Thursday\u2019s media day due to \u201cpersonal\u201d reasons."
+            ],
+            "published_at": "2026-12-04T07:11:20Z",
+            "source_id": "planetf1",
+            "source_name": "PlanetF1",
+            "url": "https://www.planetf1.com/news/2026-f1-drivers-dinner-lewis-hamilton-photos"
+          }
+        ],
+        "summary": "PlanetF1: \u201cLewis Hamilton has given fans a glimpse inside the annual F1 drivers' dinner...\u201d\n\n\u201cEven who would pay the bill was sorted before the Abu Dhabi, with F1 2026 champion-elect Kimi Antonelli saying he\u2019d cover it with the \u201cbonus\u201d for winning the world title.\u201d\n\n\u201cSeveral drivers, though, were missing. Verstappen and Nico Hulkenberg weren\u2019t present; neither was Fernando Alonso, who missed Thursday\u2019s media day due to \u201cpersonal\u201d reasons.\u201d",
+        "teams": [],
+        "topic": "general",
+        "updated_at": "2026-12-04T07:52:35Z",
+        "why_it_matters": "This report provides season context. Its cited evidence should be read alongside subsequent updates."
+      },
+      {
+        "attribution": "Reported claim",
+        "claim_type": "fact",
+        "confidence_label": "reported",
+        "drivers": [
+          "Max Verstappen",
+          "Nico Hulkenberg",
+          "Fernando Alonso"
+        ],
+        "headline": "F1 driver dinner in Abu Dhabi held with three figures absent | RacingNews365",
+        "id": "story-e1329916b076c18b0dc0",
+        "published_at": "2026-12-04T07:10:00Z",
+        "sources": [
+          {
+            "evidence_excerpt": "Article To news overview \u00a9 F1 Formula 1's grid gathered for its traditional end-of-season drivers' dinner on Thursday night in Abu Dhabi, though three notable names were missing from the table.",
+            "evidence_excerpts": [
+              "Article To news overview \u00a9 F1 Formula 1's grid gathered for its traditional end-of-season drivers' dinner on Thursday night in Abu Dhabi, though three notable names were missing from the table.",
+              "Max Verstappen, Nico Hulkenberg and Fernando Alonso all skipped the event ahead of the season finale at Yas Marina Circuit.",
+              "Neither Verstappen nor Hulkenberg has offered a public explanation for their absence, however, Verstappen's reason appears to be due to a family bereavement."
+            ],
+            "published_at": "2026-12-04T07:10:00Z",
+            "source_id": "racingnews365_f1",
+            "source_name": "RacingNews365 Formula 1",
+            "url": "https://racingnews365.com/f1-driver-dinner-in-abu-dhabi-held-with-three-figures-absent"
+          }
+        ],
+        "summary": "RacingNews365 Formula 1: \u201cArticle To news overview \u00a9 F1 Formula 1's grid gathered for its traditional end-of-season drivers' dinner on Thursday night in Abu Dhabi, though three notable names were missing from the table.\u201d\n\n\u201cMax Verstappen, Nico Hulkenberg and Fernando Alonso all skipped the event ahead of the season finale at Yas Marina Circuit.\u201d\n\n\u201cNeither Verstappen nor Hulkenberg has offered a public explanation for their absence, however, Verstappen's reason appears to be due to a family bereavement.\u201d",
+        "teams": [
+          "Aston Martin"
+        ],
+        "topic": "general",
+        "updated_at": "2026-12-04T07:52:35Z",
+        "why_it_matters": "This report provides season context. Its cited evidence should be read alongside subsequent updates."
+      },
+      {
+        "attribution": "Reported claim",
+        "claim_type": "fact",
+        "confidence_label": "reported",
+        "drivers": [
+          "Max Verstappen",
+          "GianPiero Lambiase"
+        ],
+        "headline": "GianPiero Lambiase update as Max Verstappen leads tributes at Abu Dhabi GP",
+        "id": "story-7f05c66a9aa9613fb394",
+        "published_at": "2026-12-04T06:28:48Z",
+        "sources": [
+          {
+            "evidence_excerpt": "GianPiero Lambiase and Max Verstappen in the Red Bull garage at the 2026 Italian Grand Prix YAS MARINA \u2013 GianPiero Lambiase is expected to return to the Red Bull pit wall as",
+            "evidence_excerpts": [
+              "GianPiero Lambiase and Max Verstappen in the Red Bull garage at the 2026 Italian Grand Prix YAS MARINA \u2013 GianPiero Lambiase is expected to return to the Red Bull pit wall as",
+              "GianPiero Lambiase set to return for Abu Dhabi Grand Prix swansong McLaren announced in April that Lambiase, who has served as Verstappen\u2019s race engineer since May 2016, is to join the team",
+              "PlanetF1.com understands that Lambiase is set to return to the Red Bull pit wall in Abu Dhabi this weekend before handing over to Hart on a permanent basis for the F1 2027"
+            ],
+            "published_at": "2026-12-04T06:28:48Z",
+            "source_id": "planetf1",
+            "source_name": "PlanetF1",
+            "url": "https://www.planetf1.com/news/gianpiero-lambiase-max-verstappen-abu-dhabi-grand-prix-2026-last-race"
+          }
+        ],
+        "summary": "PlanetF1: \u201cGianPiero Lambiase and Max Verstappen in the Red Bull garage at the 2026 Italian Grand Prix YAS MARINA \u2013 GianPiero Lambiase is expected to return to the Red Bull pit wall as\u201d\n\n\u201cGianPiero Lambiase set to return for Abu Dhabi Grand Prix swansong McLaren announced in April that Lambiase, who has served as Verstappen\u2019s race engineer since May 2016, is to join the team\u201d\n\n\u201cPlanetF1.com understands that Lambiase is set to return to the Red Bull pit wall in Abu Dhabi this weekend before handing over to Hart on a permanent basis for the F1 2027\u201d",
+        "teams": [
+          "Red Bull",
+          "McLaren"
+        ],
+        "topic": "driver_market",
+        "updated_at": "2026-12-04T07:52:35Z",
+        "why_it_matters": "Driver and personnel developments can affect future team plans. Reported negotiations remain uncertain until announced."
+      },
+      {
+        "attribution": "Reported claim",
+        "claim_type": "analysis",
+        "confidence_label": "reported",
+        "drivers": [
+          "Kimi Antonelli",
+          "George Russell",
+          "Fred Vesti"
+        ],
+        "headline": "Toto Wolff urges Mercedes caution after demolishing F1 rivals | RacingNews365",
+        "id": "story-30f3527bfcb2e50468fd",
+        "published_at": "2026-12-04T06:25:00Z",
+        "sources": [
+          {
+            "evidence_excerpt": "Article To news overview \u00a9 XPB Images Toto Wolff has urged caution heading into the Abu Dhabi Grand Prix, warning that Mercedes should not expect a repeat of the dominant one-two it",
+            "evidence_excerpts": [
+              "Article To news overview \u00a9 XPB Images Toto Wolff has urged caution heading into the Abu Dhabi Grand Prix, warning that Mercedes should not expect a repeat of the dominant one-two it",
+              "\"Qatar was a very strong weekend,\" began Wolff. \"The car was in a good window, the circuit played to its strengths and we executed well. But we won't get carried away.",
+              "\"We were particularly strong in the medium and high-speed corners in Qatar; Yas Marina has much more low-speed content, and we know that has not been our strength this year."
+            ],
+            "published_at": "2026-12-04T06:25:00Z",
+            "source_id": "racingnews365_f1",
+            "source_name": "RacingNews365 Formula 1",
+            "url": "https://racingnews365.com/toto-wolff-urges-mercedes-caution-after-demolishing-f1-rivals"
+          }
+        ],
+        "summary": "RacingNews365 Formula 1: \u201cArticle To news overview \u00a9 XPB Images Toto Wolff has urged caution heading into the Abu Dhabi Grand Prix, warning that Mercedes should not expect a repeat of the dominant one-two it\u201d\n\n\u201c\"Qatar was a very strong weekend,\" began Wolff. \"The car was in a good window, the circuit played to its strengths and we executed well. But we won't get carried away.\u201d\n\n\u201c\"We were particularly strong in the medium and high-speed corners in Qatar; Yas Marina has much more low-speed content, and we know that has not been our strength this year.\u201d",
+        "teams": [
+          "Mercedes"
+        ],
+        "topic": "technical",
+        "updated_at": "2026-12-04T07:52:35Z",
+        "why_it_matters": "Technical changes can affect car performance and development priorities. Competitive gains require evidence from track running."
+      },
+      {
+        "attribution": "Reported claim",
+        "claim_type": "analysis",
+        "confidence_label": "reported",
+        "drivers": [
+          "Max Verstappen"
+        ],
+        "headline": "Max Verstappen prepares for fight as McLaren dealt alarming message | RacingNews365",
+        "id": "story-de07b02eebfca98e0466",
+        "published_at": "2026-12-04T05:30:00Z",
+        "sources": [
+          {
+            "evidence_excerpt": "Article To news overview \u00a9 Red Bull Content Pool Max Verstappen has warned McLaren that Red Bull expects to be significantly stronger in Abu Dhabi than it was in Qatar, as the",
+            "evidence_excerpts": [
+              "Article To news overview \u00a9 Red Bull Content Pool Max Verstappen has warned McLaren that Red Bull expects to be significantly stronger in Abu Dhabi than it was in Qatar, as the",
+              "\"We go into the final race of the season on equal on points with McLaren so we are hoping for a positive result to finish the season on a high,\" he said.",
+              "from the car. \"In Abu Dhabi, this circuit typically suits the team more, so we will have more chance fighting for a better position."
+            ],
+            "published_at": "2026-12-04T05:30:00Z",
+            "source_id": "racingnews365_f1",
+            "source_name": "RacingNews365 Formula 1",
+            "url": "https://racingnews365.com/max-verstappen-prepares-for-fight-as-mclaren-dealt-alarming-message"
+          }
+        ],
+        "summary": "RacingNews365 Formula 1: \u201cArticle To news overview \u00a9 Red Bull Content Pool Max Verstappen has warned McLaren that Red Bull expects to be significantly stronger in Abu Dhabi than it was in Qatar, as the\u201d\n\n\u201c\"We go into the final race of the season on equal on points with McLaren so we are hoping for a positive result to finish the season on a high,\" he said.\u201d\n\n\u201cfrom the car. \"In Abu Dhabi, this circuit typically suits the team more, so we will have more chance fighting for a better position.\u201d",
+        "teams": [
+          "Red Bull",
+          "McLaren"
+        ],
+        "topic": "race",
+        "updated_at": "2026-12-04T07:52:35Z",
+        "why_it_matters": "This report adds context for the next race or a completed session. The race forecast is published separately at its scheduled checkpoint."
+      },
+      {
+        "attribution": "Reported claim",
+        "claim_type": "analysis",
+        "confidence_label": "reported",
+        "drivers": [
+          "Lewis Hamilton",
+          "Charles Leclerc"
+        ],
+        "headline": "Lewis Hamilton pitched plan to Ferrari to control on-track battles with Leclerc",
+        "id": "story-519b14b935a80a1f7763",
+        "published_at": "2026-12-04T05:28:40Z",
+        "sources": [
+          {
+            "evidence_excerpt": "Lewis Hamilton pitched a plan to Ferrari regarding the team's racing rules Lewis Hamilton \u201cpresented a plan\u201d to Ferrari after September\u2019s Italian Grand Prix centred on how he and teammate Charles Leclerc",
+            "evidence_excerpts": [
+              "Lewis Hamilton pitched a plan to Ferrari regarding the team's racing rules Lewis Hamilton \u201cpresented a plan\u201d to Ferrari after September\u2019s Italian Grand Prix centred on how he and teammate Charles Leclerc",
+              "Hamilton revealed that he pitched a proposal to the team before the on-track tension between him and Leclerc escalated, which he hopes will be revisited over the winter.",
+              "\u201cI presented a plan already after Monza. So hopefully we\u2019ll get time to tackle it at the end of the year.\u201d"
+            ],
+            "published_at": "2026-12-04T05:28:40Z",
+            "source_id": "planetf1",
+            "source_name": "PlanetF1",
+            "url": "https://www.planetf1.com/news/lewis-hamilton-ferrari-team-orders-plan-leclerc"
+          }
+        ],
+        "summary": "PlanetF1: \u201cLewis Hamilton pitched a plan to Ferrari regarding the team's racing rules Lewis Hamilton \u201cpresented a plan\u201d to Ferrari after September\u2019s Italian Grand Prix centred on how he and teammate Charles Leclerc\u201d\n\n\u201cHamilton revealed that he pitched a proposal to the team before the on-track tension between him and Leclerc escalated, which he hopes will be revisited over the winter.\u201d\n\n\u201c\u201cI presented a plan already after Monza. So hopefully we\u2019ll get time to tackle it at the end of the year.\u201d\u201d",
+        "teams": [
+          "Ferrari"
+        ],
+        "topic": "regulations",
+        "updated_at": "2026-12-04T07:52:35Z",
+        "why_it_matters": "Sporting or technical rule changes can affect team decisions. Check the cited document for scope and implementation dates."
+      },
+      {
+        "attribution": "Reported claim",
+        "claim_type": "fact",
+        "confidence_label": "reported",
+        "drivers": [
+          "Lewis Hamilton",
+          "Max Verstappen",
+          "Fernando Alonso",
+          "Nico Hulkenberg"
+        ],
+        "headline": "Social Media: Drivers meet for end-of-season dinner ahead of final race weekend \u2013 RaceFans",
+        "id": "story-dcf1ea12127d5abc255b",
+        "published_at": "2026-12-03T21:12:03Z",
+        "sources": [
+          {
+            "evidence_excerpt": "Formula 1 drivers met for their regular end-of-season dinner ahead of the Abu Dhabi Grand Prix.",
+            "evidence_excerpts": [
+              "Formula 1 drivers met for their regular end-of-season dinner ahead of the Abu Dhabi Grand Prix.",
+              "I\u2019m proud to the stare the track with each of these men.\u201d Hamilton\u2019s pictures indicate 19 of the 22 drivers attended, with Max Verstappen , Fernando Alonso and Nico Hulkenberg not present.",
+              "Alonso did not attend the paddock on Thursday."
+            ],
+            "published_at": "2026-12-03T21:12:03Z",
+            "source_id": "racefans_f1",
+            "source_name": "RaceFans Formula 1",
+            "url": "https://www.racefans.net/2026/12/03/social-media-drivers-meet-for-end-of-season-dinner-ahead-of-final-race-weekend/"
+          }
+        ],
+        "summary": "RaceFans Formula 1: \u201cFormula 1 drivers met for their regular end-of-season dinner ahead of the Abu Dhabi Grand Prix.\u201d\n\n\u201cI\u2019m proud to the stare the track with each of these men.\u201d Hamilton\u2019s pictures indicate 19 of the 22 drivers attended, with Max Verstappen , Fernando Alonso and Nico Hulkenberg not present.\u201d\n\n\u201cAlonso did not attend the paddock on Thursday.\u201d",
+        "teams": [],
+        "topic": "general",
+        "updated_at": "2026-12-04T07:52:35Z",
+        "why_it_matters": "This report provides season context. Its cited evidence should be read alongside subsequent updates."
+      },
+      {
+        "attribution": "Reported claim",
+        "claim_type": "fact",
+        "confidence_label": "reported",
+        "drivers": [
+          "Max Verstappen",
+          "Kelly Piquet",
+          "Lewis Hamilton"
+        ],
+        "headline": "Max Verstappen expecting second child as Lewis Hamilton demands 'rescue mission' \u2013 RacingNews365 Review | RacingNews365",
+        "id": "story-f8d9d4109b9fe16233fb",
+        "published_at": "2026-12-03T21:00:00Z",
+        "sources": [
+          {
+            "evidence_excerpt": "Article To news overview \u00a9 XPB Images Max Verstappen has announced that he and partner Kelly Piquet are expecting their second child together.",
+            "evidence_excerpts": [
+              "Article To news overview \u00a9 XPB Images Max Verstappen has announced that he and partner Kelly Piquet are expecting their second child together.",
+              "READ MORE: Max Verstappen announces second child with partner Kelly Piquet Lewis Hamilton demands 'humanitarian rescue mission' after Gaza Strip visit Lewis Hamilton has demanded that \"certain countries\" and governments take more",
+              "READ MORE: Lewis Hamilton demands 'humanitarian rescue mission' after Gaza Strip visit \u00a9 XPB Images Exclusive: Red Bull boss reveals Max Verstappen \u2018heart health\u2019 request as Daytona debut awaits Red Bull has"
+            ],
+            "published_at": "2026-12-03T21:00:00Z",
+            "source_id": "racingnews365_f1",
+            "source_name": "RacingNews365 Formula 1",
+            "url": "https://racingnews365.com/max-verstappen-expecting-second-child-as-lewis-hamilton-demands-rescue-mission-racingnews365-review"
+          }
+        ],
+        "summary": "RacingNews365 Formula 1: \u201cArticle To news overview \u00a9 XPB Images Max Verstappen has announced that he and partner Kelly Piquet are expecting their second child together.\u201d\n\n\u201cREAD MORE: Max Verstappen announces second child with partner Kelly Piquet Lewis Hamilton demands 'humanitarian rescue mission' after Gaza Strip visit Lewis Hamilton has demanded that \"certain countries\" and governments take more\u201d\n\n\u201cREAD MORE: Lewis Hamilton demands 'humanitarian rescue mission' after Gaza Strip visit \u00a9 XPB Images Exclusive: Red Bull boss reveals Max Verstappen \u2018heart health\u2019 request as Daytona debut awaits Red Bull has\u201d",
+        "teams": [
+          "Red Bull"
+        ],
+        "topic": "general",
+        "updated_at": "2026-12-04T07:52:35Z",
+        "why_it_matters": "This report provides season context. Its cited evidence should be read alongside subsequent updates."
+      },
+      {
+        "attribution": "Reported claim",
+        "claim_type": "fact",
+        "confidence_label": "reported",
+        "drivers": [
+          "Liam Lawson",
+          "Arvid Lindblad"
+        ],
+        "headline": "Liam Lawson reveals consequence of Qatar clash with teammate Lindblad",
+        "id": "story-ca6628293a9b66e94378",
+        "published_at": "2026-12-03T19:05:56Z",
+        "sources": [
+          {
+            "evidence_excerpt": "Lawsn insists Qatar has been put behind the Racing Bulls duo YAS MARINA \u2013 Liam Lawson has conceded that he will take less risk when battling his Racing Bulls teammate Arvid Lindblad",
+            "evidence_excerpts": [
+              "Lawsn insists Qatar has been put behind the Racing Bulls duo YAS MARINA \u2013 Liam Lawson has conceded that he will take less risk when battling his Racing Bulls teammate Arvid Lindblad",
+              "Asked about the inevitable debrief between the pair, Lawson said: \u201cIt was okay. \u201cObviously, in the moment, these things are not nice.",
+              "\u201cNaturally, you probably do,\u201d he said when asked if he would leave some extra margin this weekend. \u201cYou know, you don\u2019t take as much risk."
+            ],
+            "published_at": "2026-12-03T19:05:56Z",
+            "source_id": "planetf1",
+            "source_name": "PlanetF1",
+            "url": "https://www.planetf1.com/news/liam-lawson-arvid-lindblad-qatar-crash-consequence"
+          }
+        ],
+        "summary": "PlanetF1: \u201cLawsn insists Qatar has been put behind the Racing Bulls duo YAS MARINA \u2013 Liam Lawson has conceded that he will take less risk when battling his Racing Bulls teammate Arvid Lindblad\u201d\n\n\u201cAsked about the inevitable debrief between the pair, Lawson said: \u201cIt was okay. \u201cObviously, in the moment, these things are not nice.\u201d\n\n\u201c\u201cNaturally, you probably do,\u201d he said when asked if he would leave some extra margin this weekend. \u201cYou know, you don\u2019t take as much risk.\u201d",
+        "teams": [
+          "Racing Bulls"
+        ],
+        "topic": "race",
+        "updated_at": "2026-12-04T07:52:35Z",
+        "why_it_matters": "This report adds context for the next race or a completed session. The race forecast is published separately at its scheduled checkpoint."
+      },
+      {
+        "attribution": "Reported claim",
+        "claim_type": "fact",
+        "confidence_label": "reported",
+        "drivers": [
+          "Sergio Perez",
+          "Carlos Sainz"
+        ],
+        "headline": "F1 drivers react after freak marshal incident: \u2018You cannot go right\u2019 | RacingNews365",
+        "id": "story-affde33b9984d6f1f4d3",
+        "published_at": "2026-12-03T19:00:00Z",
+        "sources": [
+          {
+            "evidence_excerpt": "Article To news overview Sergio Perez has described the moment he spotted a marshal standing trackside as the lights went out at the Qatar Grand Prix, revealing he initially mistook the official",
+            "evidence_excerpts": [
+              "Article To news overview Sergio Perez has described the moment he spotted a marshal standing trackside as the lights went out at the Qatar Grand Prix, revealing he initially mistook the official",
+              "\"I had no idea what was going on. I thought it was a fan or a crazy fan on the track,\" Perez told select media, including RacingNews365 .",
+              "The FIA has since carried out a review with Lusail circuit organisers and reinforced start-line procedures to ensure grid marshals remain stationary until the field has fully departed."
+            ],
+            "published_at": "2026-12-03T19:00:00Z",
+            "source_id": "racingnews365_f1",
+            "source_name": "RacingNews365 Formula 1",
+            "url": "https://racingnews365.com/f1-drivers-react-after-freak-marshal-incident-you-cannot-go-right"
+          }
+        ],
+        "summary": "RacingNews365 Formula 1: \u201cArticle To news overview Sergio Perez has described the moment he spotted a marshal standing trackside as the lights went out at the Qatar Grand Prix, revealing he initially mistook the official\u201d\n\n\u201c\"I had no idea what was going on. I thought it was a fan or a crazy fan on the track,\" Perez told select media, including RacingNews365 .\u201d\n\n\u201cThe FIA has since carried out a review with Lusail circuit organisers and reinforced start-line procedures to ensure grid marshals remain stationary until the field has fully departed.\u201d",
+        "teams": [
+          "Cadillac F1 Team",
+          "Williams"
+        ],
+        "topic": "regulations",
+        "updated_at": "2026-12-04T07:52:35Z",
+        "why_it_matters": "Sporting or technical rule changes can affect team decisions. Check the cited document for scope and implementation dates."
+      }
+    ],
+    "next_check_at": "2026-12-06T07:52:35Z",
+    "provider": "deepseek",
+    "schema_version": "2.0",
+    "sources_checked": 7,
+    "status": "published",
+    "summary": "12 sourced F1 updates. Open each report for evidence and context.",
+    "updated_at": "2026-12-04T07:52:35Z"
+  },
+  {
     "brief_id": "news-51f860188b0de0d5d0c6",
     "checked_at": "2026-12-02T02:12:30Z",
     "coverage_note": "Some sources could not be checked. These reports reflect the linked evidence that was available.",
