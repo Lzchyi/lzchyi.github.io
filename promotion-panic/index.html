@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102d3c">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<title>升职记 · 好友试玩</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 48% 10%,#28595e,#0c2736 83%);color:#102d3c;display:grid;place-items:center;min-height:100svh;font:16px/1.55 system-ui,"PingFang SC","Microsoft Yahei",sans-serif;padding:24px 16px}
+main{background:#fffaf0;width:min(440px,100%);border-radius:16px;box-shadow:0 20px 70px #051b27a1;overflow:hidden}
+header{position:relative;background:#ffe9c7;isolation:isolate;padding:36px 30px 52px;overflow:hidden;border-bottom:2px solid #102d3c}
+svg{position:absolute;right:0;bottom:0;width:61%;z-index:-1}
+h1{font-size:clamp(48px,13vw,72px);font-weight:950;letter-spacing:-.06em;line-height:1.15;margin:5px 0;text-shadow:0 3px #ffbf39;transform:rotate(-4deg);transform-origin:left}
+header b{display:block;letter-spacing:1px;font-weight:950;transform:rotate(-4deg);transform-origin:left}
+em{font-style:normal;color:#b33c23}
+form{padding:26px 30px 21px}
+h2,p{margin:0}
+h2{font-size:22px}
+p{font-size:14px;color:#526064;margin-top:5px}
+input,button{display:block;width:100%;border-radius:8px;font:inherit;padding:12px 15px}
+input{background:white;text-align:center;letter-spacing:.45em;font-size:23px;border:2px solid #b9b4a5;margin:19px 0 14px;color:#102d3c}
+input:focus{outline:3px solid #ffbf39;border-color:#102d3c}
+input::placeholder{font-size:16px;letter-spacing:1px}
+button{font-weight:750;color:white;background:#bd4126;border:0;box-shadow:0 4px #822d1e;cursor:pointer}
+button:disabled{opacity:.6}
+#status{min-height:23px;margin-top:15px;color:#a33521}
+</style></head>
+<body>
+<main>
+<header>
+<svg aria-hidden="true" viewBox="0 0 250 195">
+<circle cx="187" cy="105" r="71" fill="#ffbf39"/>
+<path fill="#267574" d="M50 195v-51l30-5v56h33v-79l41-6v85h43V73l25-6v128z"/>
+<path fill="#102d3c" d="M41 195l99-43v-25h36v-23h36V82h38v113z"/>
+<path fill="#f2b349" d="M249 0h-72v19l-34 26 7 7 37-16 23 7 39-10z"/>
+<path d="M173 29v49" fill="none" stroke="#102d3c" stroke-width="2"/>
+<circle cx="173" cy="74" r="27" fill="#be4328" stroke="#102d3c" stroke-width="2"/>
+<path fill="#ffdc8a" d="m173 74 27-14v20z"/>
+</svg>
+<b>PROMOTION <em>PANIC</em></b><h1>升职记</h1>
+</header>
+<form>
+<h2>好友试玩 · V1.7.2</h2>
+<p>输入邀请人给你的六位密码，进办公室打卡。</p>
+<input type="password" inputmode="numeric" autocomplete="off" maxlength="6" pattern="[0-9]{6}" required aria-label="试玩密码" placeholder="六位试玩密码">
+<button type="submit">进入游戏 →</button>
+<p id="status" role="status" aria-live="polite"></p>
+<noscript>请启用 JavaScript。</noscript>
+</form></main>
+<script>
+const form=document.querySelector('form'),input=form.querySelector('input'),submit=form.querySelector('button'),statusLine=document.querySelector('#status');
+let payload;
+form.addEventListener('submit',async event=>{
+  event.preventDefault();
+  if(submit.disabled)return;
+  submit.disabled=true;
+  const pass=input.value;
+  input.value='';
+  try{
+    if(!window.isSecureContext||!crypto.subtle||!window.DecompressionStream)throw Error('请用新版 Safari、Chrome 或 Edge 通过 HTTPS 打开。');
+    statusLine.textContent='正在核对工牌…';
+    if(!payload){
+      const res=await fetch('./game.bin?v=55ed2b300ea4ccd74a8fb046',{cache:'no-store',credentials:'omit'});
+      if(!res.ok)throw Error('试玩包还未就绪，请刷新后再试。');
+      payload=new Uint8Array(await res.arrayBuffer());
+    }
+    const raw=await crypto.subtle.importKey('raw',new TextEncoder().encode(pass),'PBKDF2',false,['deriveKey']);
+    const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:payload.slice(0,16),iterations:600000,hash:'SHA-256'},raw,{name:'AES-GCM',length:256},false,['decrypt']);
+    const data=await crypto.subtle.decrypt({name:'AES-GCM',iv:payload.slice(16,28)},key,payload.slice(28));
+    const game=await new Response(new Blob([data]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
+    document.open();
+    document.write(game);
+    document.close();
+  }catch(err){
+    statusLine.textContent=err.name==='OperationError'?'密码不正确，请再试一次。':err.name==='TypeError'?'下载失败，请检查网络后重试。':err.message;
+    submit.disabled=false;input.focus();
+  }
+});
+</script></body></html>
