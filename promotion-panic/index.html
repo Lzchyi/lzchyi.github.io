@@ -42,7 +42,7 @@ button:disabled{opacity:.6}
 <b>PROMOTION <em>PANIC</em></b><h1>升职记</h1>
 </header>
 <form>
-<h2>好友试玩 · V1.7.2</h2>
+<h2>好友试玩 · V1.7.3</h2>
 <p>输入邀请人给你的六位密码，进办公室打卡。</p>
 <input type="password" inputmode="numeric" autocomplete="off" maxlength="6" pattern="[0-9]{6}" required aria-label="试玩密码" placeholder="六位试玩密码">
 <button type="submit">进入游戏 →</button>
@@ -62,7 +62,7 @@ form.addEventListener('submit',async event=>{
     if(!window.isSecureContext||!crypto.subtle||!window.DecompressionStream)throw Error('请用新版 Safari、Chrome 或 Edge 通过 HTTPS 打开。');
     statusLine.textContent='正在核对工牌…';
     if(!payload){
-      const res=await fetch('./game.bin?v=55ed2b300ea4ccd74a8fb046',{cache:'no-store',credentials:'omit'});
+      const res=await fetch('./game.bin?v=18e6e8d190af16683017504b',{cache:'no-store',credentials:'omit'});
       if(!res.ok)throw Error('试玩包还未就绪，请刷新后再试。');
       payload=new Uint8Array(await res.arrayBuffer());
     }
